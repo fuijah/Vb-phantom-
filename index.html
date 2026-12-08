@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="VB Phantom — an AI assistant experience built by Banks.">
+  <title>VB Phantom | Built by Banks</title>
+  <style>
+    :root{--bg:#090b10;--panel:#11151d;--gold:#d8ad54;--gold2:#f4d58a;--muted:#aab1bf;--line:rgba(216,173,84,.22);--white:#f7f4ed}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#282012 0,transparent 35%),var(--bg);color:var(--white);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+    .brand{display:flex;gap:12px;align-items:center;font-weight:800;letter-spacing:.08em}.mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold2);font-size:21px;background:linear-gradient(145deg,#292014,#0d1017);box-shadow:0 0 24px #d8ad5420}
+    nav{display:flex;gap:22px;color:var(--muted);font-size:14px}nav a:hover{color:var(--gold2)}
+    .hero{padding:88px 0 76px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+    .eyebrow{color:var(--gold2);font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.045em;margin:16px 0 20px}
+    h1 span{color:var(--gold2)}.lead{color:var(--muted);font-size:18px;max-width:590px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:13px 20px;border-radius:10px;font-weight:750;border:1px solid var(--gold);display:inline-flex;align-items:center;justify-content:center}
+    .primary{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#17120a}.secondary{color:var(--gold2);background:#15130f}
+    .visual{min-height:330px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,#1b1a17,#10141c 65%);display:grid;place-items:center;position:relative;overflow:hidden}
+    .visual:before,.visual:after{content:"";position:absolute;border:1px solid #d8ad5430;border-radius:50%;width:270px;height:270px}
+    .visual:after{width:340px;height:340px}
+    .robot{position:relative;z-index:1;width:150px;height:150px;border:3px solid var(--gold);border-radius:38px;background:linear-gradient(145deg,#3c301c,#11151d);display:grid;place-items:center;box-shadow:0 0 55px #d8ad5430}
+    .robot-face{width:94px;height:65px;border:2px solid var(--gold2);border-radius:20px;display:flex;align-items:center;justify-content:space-evenly}
+    .eye{width:12px;height:12px;border-radius:50%;background:var(--gold2);box-shadow:0 0 12px var(--gold)}
+    .pi{position:absolute;right:24px;bottom:22px;color:var(--gold2);font-size:34px;font-weight:900;letter-spacing:-.08em}
+    section{padding:48px 0}.section-title{font-size:30px;margin:0 0 12px}.sub{color:var(--muted);margin:0 0 26px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:23px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#141923,#0e1118)}
+    .card .symbol{font-size:24px;color:var(--gold2)}.card h3{margin:10px 0 6px}.card p{color:var(--muted);margin:0;font-size:14px}
+    .price{font-size:38px;font-weight:850;color:var(--gold2);margin:10px 0}.price small{font-size:14px;color:var(--muted);font-weight:500}
+    .notice{border-left:3px solid var(--gold);padding:12px 16px;background:#17150f;color:#c9c2b4;font-size:13px;margin-top:18px}
+    footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){nav{gap:12px;font-size:12px}.hero{grid-template-columns:1fr;padding:58px 0}.visual{min-height:260px}.grid{grid-template-columns:1fr}.section-title{font-size:26px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#"><span class="mark">VB</span><span>VB PHANTOM</span></a>
+      <nav><a href="#features">Features</a><a href="#premium">Premium</a><a href="#about">About</a></nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Built by Banks</div>
+          <h1>Your ideas.<br><span>Sharper with AI.</span></h1>
+          <p class="lead">VB Phantom is an AI assistant experience designed to help you ask questions, explore ideas and get more done.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://t.me/VBphanton_bot" target="_blank" rel="noopener">Open Telegram Bot</a>
+            <a class="btn secondary" href="#features">Explore VB Phantom</a>
+          </div>
+        </div>
+        <div class="visual" aria-label="VB Phantom robot-inspired emblem">
+          <div class="robot"><div class="robot-face"><i class="eye"></i><i class="eye"></i></div></div>
+          <div class="pi">π</div>
+        </div>
+      </section>
+      <section id="features">
+        <div class="eyebrow">Designed to assist</div>
+        <h2 class="section-title">A smarter way to get started</h2>
+        <p class="sub">A focused assistant experience for everyday questions and ideas.</p>
+        <div class="grid">
+          <article class="card"><div class="symbol">✦</div><h3>Ask and explore</h3><p>Get help thinking through questions, topics and new ideas.</p></article>
+          <article class="card"><div class="symbol">⌁</div><h3>Everyday support</h3><p>Use an assistant workflow to plan, write and work through tasks.</p></article>
+          <article class="card"><div class="symbol">π</div><h3>Pi ecosystem direction</h3><p>VB Phantom is being prepared for its Pi ecosystem experience.</p></article>
+        </div>
+      </section>
+      <section id="premium">
+        <div class="eyebrow">Membership</div>
+        <h2 class="section-title">VB Phantom Premium</h2>
+        <div class="card">
+          <h3>Premium plan</h3>
+          <div class="price">5 Pi <small>/ month</small></div>
+          <p>Planned premium access across Telegram and the Pi App. Availability and payment activation are subject to completion of the Pi integration.</p>
+          <div class="notice">This page is an initial website preview. Pi payments, Pi SDK authentication and live AI chat are not activated by this static page.</div>
+        </div>
+      </section>
+      <section id="about">
+        <div class="eyebrow">About</div>
+        <h2 class="section-title">Independent. Forward-looking.</h2>
+        <p class="sub">VB Phantom is an independent project. “VB” stands for Viktor Banks. Built by Banks.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://t.me/VBphanton_bot" target="_blank" rel="noopener">Connect on Telegram</a>
+          <a class="btn secondary" href="https://sites.google.com/view/vbphantom/home/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>
+          <a class="btn secondary" href="https://sites.google.com/view/vbphantom/home/terms-of-service" target="_blank" rel="noopener">Terms of Service</a>
+        </div>
+      </section>
+    </main>
+    <footer><div class="foot"><span>© <span id="year"></span> VB Phantom. Built by Banks.</span><span>Independent project · Pi integration in progress</span></div></footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
